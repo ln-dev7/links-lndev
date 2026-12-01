@@ -40,10 +40,13 @@ window.LN = {
         fr: 'L’appli pour savoir où sortir au Cameroun : restos, cafés, lounges et balades à Douala et Yaoundé, avec les photos et les avis des gens qui y sont allés.',
         en: 'The app to find where to go out in Cameroon: restaurants, cafés, lounges and outings in Douala and Yaoundé, with photos and reviews from people who have been there.',
       },
+      // Liens marqués « lndev » pour que Lysties voie les visiteurs venus de mes comptes : paramètres UTM sur le site,
+      // « referrer » sur Google Play (remonte dans la Play Console). L'App Store ne garde une source qu'avec le jeton
+      // fournisseur (pt) de Lysties : on ne l'a pas, d'où le « ct » seul (sans effet tant que pt manque).
       links: [
-        { kind: 'site', url: 'https://lysties.com', label: { fr: 'Découvrir Lysties', en: 'Discover Lysties' } },
-        { kind: 'appStore', url: 'https://apps.apple.com/app/lysties/id6824955261' },
-        { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lysties.mobile' },
+        { kind: 'site', url: 'https://lysties.com/?utm_source=lndev&utm_medium=link_in_bio&utm_campaign=lndev_collab&ref=lndev', label: { fr: 'Découvrir Lysties', en: 'Discover Lysties' } },
+        { kind: 'appStore', url: 'https://apps.apple.com/app/lysties/id6824955261?ct=lndev' },
+        { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lysties.mobile&referrer=utm_source%3Dlndev%26utm_medium%3Dlink_in_bio%26utm_campaign%3Dlndev_collab' },
       ],
     },
     {
