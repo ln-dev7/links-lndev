@@ -252,9 +252,16 @@
   }
 
   // Les collabs qui ont un lien (content.js), dans l'ordre
-  function collabs() {
+  function allCollabs() {
     return (C.collabs || []).filter(function (c) {
       return c.links && c.links.length && c.links[0].url
+    })
+  }
+
+  // Celles du dossier « Collabs » (ou de la tuile seule) : pas celles qui ont leur propre icône (home: true)
+  function collabs() {
+    return allCollabs().filter(function (c) {
+      return !c.home
     })
   }
 
@@ -275,7 +282,7 @@
     if (key && key.indexOf('collab:') === 0) {
       var id = key.slice(7)
       return (
-        collabs().filter(function (c) {
+        allCollabs().filter(function (c) {
           return c.id === id
         })[0] || null
       )
@@ -757,7 +764,7 @@
   var narrowDefault = idsOf(groupItems('home'))
   var defaults = {
     narrow: narrowDefault,
-    wide: ['travora', 'voxylio', 'tchope', 'oddwink', 'qea', 'chess', 'portfolio', 'github', 'contact', 'collabs'],
+    wide: ['travora', 'voxylio', 'tchope', 'lysties', 'qea', 'chess', 'portfolio', 'github', 'contact', 'collabs'],
     dock: idsOf(groupItems('dock')),
   }
 

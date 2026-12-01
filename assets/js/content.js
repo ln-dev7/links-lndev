@@ -27,7 +27,25 @@ window.LN = {
   // Deux ou plus : elles se rangent dans un dossier « Collabs », comme sur iPhone. Pour en ajouter une, ajoute un objet
   // ici (et son icône carrée dans assets/img/apps/) ; rien d'autre à toucher. Le premier lien est le bouton principal.
   // index.html garde en dur la tuile de la première, pour les visiteurs sans JavaScript.
+  // « home: true » : la collab a sa propre icône sur l'écran d'accueil (tuile écrite dans index.html) et n'entre pas
+  // dans le dossier ; sa fiche reste une fiche de collab (« Collaboration commerciale »).
   collabs: [
+    {
+      id: 'lysties',
+      name: 'Lysties',
+      icon: 'assets/img/apps/lysties.svg',
+      home: true,
+      subtitle: { fr: 'Collaboration commerciale', en: 'Paid partnership' },
+      description: {
+        fr: 'L’appli pour savoir où sortir au Cameroun : restos, cafés, lounges et balades à Douala et Yaoundé, avec les photos et les avis des gens qui y sont allés.',
+        en: 'The app to find where to go out in Cameroon: restaurants, cafés, lounges and outings in Douala and Yaoundé, with photos and reviews from people who have been there.',
+      },
+      links: [
+        { kind: 'site', url: 'https://lysties.com', label: { fr: 'Découvrir Lysties', en: 'Discover Lysties' } },
+        { kind: 'appStore', url: 'https://apps.apple.com/app/lysties/id6824955261' },
+        { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lysties.mobile' },
+      ],
+    },
     {
       id: 'saily',
       name: 'Saily',
@@ -87,6 +105,7 @@ window.LN = {
         { kind: 'github', url: 'https://github.com/ln-dev7/tchope' },
       ],
     },
+    // Oddwink : masqué de la page le 1er déc. 2026 (tuile commentée dans index.html, Lysties à sa place).
     oddwink: {
       name: 'Oddwink',
       icon: 'assets/img/apps/oddwink.png',
