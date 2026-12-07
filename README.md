@@ -4,7 +4,7 @@ La page de liens de Leonel Ngoya (LN), en français et en anglais. HTML, CSS et 
 
 La page est pensée comme l’écran d’accueil de mon téléphone : l’heure de Douala en grand, un fond qui suit le ciel de Douala à l’heure réelle (aube, journée, coucher de soleil, nuit étoilée), mes apps en vraies icônes, deux widgets et mes réseaux dans le dock.
 
-- **Apps** : Travora, Voxylio, Tchopé (Oddwink masqué depuis le 1er déc. 2026). **Collabs** : Lysties (sa propre icône, à la place d’Oddwink), Saily. Un tap ouvre une fiche avec la description et les liens (site, App Store, Google Play, extensions…).
+- **Apps** : Travora, Voxylio, Tchopé, Oddwink. **Collabs** : Lysties (sa propre icône), Saily. Un tap ouvre une fiche avec la description et les liens (site, App Store, Google Play, extensions…).
 - **Quiz et Anecdotes** (retiré) : le widget est commenté dans `index.html` ; le décommenter suffit pour le remettre, le code et les questions sont toujours en place.
 - **Chess.com** : mon classement public (rapide, blitz) chargé depuis l’API publique de Chess.com ; sans réponse, le widget invite simplement à jouer.
 - **Travail et contact** : portfolio, GitHub, Contact et Collabs. Contact ouvre une fenêtre avec deux choix : « Enregistrer mon contact » (`contact.vcf`, la même fiche que [hi.lndev.me](https://hi.lndev.me) : nom, titre, numéro de téléphone, email, site, LinkedIn, X, GitHub ; le téléphone propose de l’ajouter aux contacts) et « M’écrire » (l’email). `vercel.json` sert la fiche en `text/vcard` « inline » pour que l’aperçu natif s’ouvre au lieu d’un simple téléchargement. Sans JavaScript, Contact ouvre directement la fiche.

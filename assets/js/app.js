@@ -764,7 +764,7 @@
   var narrowDefault = idsOf(groupItems('home'))
   var defaults = {
     narrow: narrowDefault,
-    wide: ['travora', 'voxylio', 'tchope', 'lysties', 'qea', 'chess', 'portfolio', 'github', 'contact', 'collabs'],
+    wide: ['travora', 'voxylio', 'tchope', 'lysties', 'oddwink', 'qea', 'chess', 'portfolio', 'github', 'contact', 'collabs'],
     dock: idsOf(groupItems('dock')),
   }
 

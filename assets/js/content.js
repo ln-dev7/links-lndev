@@ -108,11 +108,10 @@ window.LN = {
         { kind: 'github', url: 'https://github.com/ln-dev7/tchope' },
       ],
     },
-    // Oddwink : masqué de la page le 1er déc. 2026 (tuile commentée dans index.html, Lysties à sa place).
     oddwink: {
       name: 'Oddwink',
       icon: 'assets/img/apps/oddwink.png',
-      platforms: { fr: 'Web, iOS et Android (test fermé)', en: 'Web, iOS and Android (closed test)' },
+      platforms: { fr: 'Web, iOS et Android', en: 'Web, iOS and Android' },
       description: {
         fr: 'Des jeux entre amis sur un téléphone partagé, en français et en anglais : L’Intrus, Mot Complice et d’autres jeux pour jouer ensemble.',
         en: 'Party games on one shared phone, in French and English: Odd One Out, Secret Helper and more games to play together.',
@@ -120,7 +119,7 @@ window.LN = {
       links: [
         { kind: 'site', url: 'https://oddwink.lndev.me' },
         { kind: 'appStore', url: 'https://apps.apple.com/app/oddwink/id6830394695' },
-        { kind: 'googlePlay', url: 'https://play.google.com/apps/testing/com.lndev.oddwink', label: { fr: 'Google Play version test', en: 'Google Play test version' } },
+        { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lndev.oddwink' },
       ],
     },
   },
