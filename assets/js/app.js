@@ -678,6 +678,7 @@
   }
 
   function loadChess() {
+    if (!$('#chess-stats')) return
     var cached = null
     try {
       cached = JSON.parse(sessionStorage.getItem('ln-chess') || 'null')
@@ -764,7 +765,7 @@
   var narrowDefault = idsOf(groupItems('home'))
   var defaults = {
     narrow: narrowDefault,
-    wide: ['travora', 'voxylio', 'tchope', 'lysties', 'oddwink', 'qea', 'chess', 'portfolio', 'github', 'contact', 'collabs'],
+    wide: ['travora', 'voxylio', 'tchope', 'travora-books', 'lysties', 'qea', 'chess', 'portfolio', 'github', 'contact', 'collabs', 'oddwink'],
     dock: idsOf(groupItems('dock')),
   }
 

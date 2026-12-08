@@ -4,9 +4,9 @@ La page de liens de Leonel Ngoya (LN), en français et en anglais. HTML, CSS et 
 
 La page est pensée comme l’écran d’accueil de mon téléphone : l’heure de Douala en grand, un fond qui suit le ciel de Douala à l’heure réelle (aube, journée, coucher de soleil, nuit étoilée), mes apps en vraies icônes, deux widgets et mes réseaux dans le dock.
 
-- **Apps** : Travora, Voxylio, Tchopé, Oddwink. **Collabs** : Lysties (sa propre icône), Saily. Un tap ouvre une fiche avec la description et les liens (site, App Store, Google Play, extensions…).
+- **Apps** : Travora, Voxylio, Tchopé, Travora Books, Oddwink. **Collabs** : Lysties (sa propre icône), Saily. Un tap ouvre une fiche avec la description et les liens (site, App Store, Google Play, extensions…).
 - **Quiz et Anecdotes** (retiré) : le widget est commenté dans `index.html` ; le décommenter suffit pour le remettre, le code et les questions sont toujours en place.
-- **Chess.com** : mon classement public (rapide, blitz) chargé depuis l’API publique de Chess.com ; sans réponse, le widget invite simplement à jouer.
+- **Chess.com** (carte masquée) : mon classement public (rapide, blitz) chargé depuis l’API publique de Chess.com ; sans réponse, le widget invite simplement à jouer.
 - **Travail et contact** : portfolio, GitHub, Contact et Collabs. Contact ouvre une fenêtre avec deux choix : « Enregistrer mon contact » (`contact.vcf`, la même fiche que [hi.lndev.me](https://hi.lndev.me) : nom, titre, numéro de téléphone, email, site, LinkedIn, X, GitHub ; le téléphone propose de l’ajouter aux contacts) et « M’écrire » (l’email). `vercel.json` sert la fiche en `text/vcard` « inline » pour que l’aperçu natif s’ouvre au lieu d’un simple téléchargement. Sans JavaScript, Contact ouvre directement la fiche.
 - **Collabs** : mes collaborations avec des marques (`collabs` dans `assets/js/content.js`). Une seule : son icône s’affiche telle quelle (aujourd’hui Saily) et ouvre sa fiche (« Collaboration commerciale », description, code promo à copier, lien). Deux ou plus : elles se rangent dans un dossier « Collabs » comme sur iPhone (aperçu de 9 icônes au plus ; un toucher ouvre le dossier, un toucher sur une marque ouvre sa fiche). Ajouter une collab = un objet dans `collabs` et son icône carrée dans `assets/img/apps/`.
 - **Dock** : TikTok, Instagram, YouTube, X, LinkedIn, Threads.

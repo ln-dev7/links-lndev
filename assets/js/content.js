@@ -78,6 +78,16 @@ window.LN = {
         { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lndev.travora' },
       ],
     },
+    'travora-books': {
+      name: 'Travora Books',
+      icon: 'assets/img/apps/travora-books.svg',
+      platforms: { fr: 'Web', en: 'Web' },
+      description: {
+        fr: 'Transforme tes photos de voyage en livre photo A5 à couverture rigide, illustrée aux couleurs d’un pays ou d’une ville.',
+        en: 'Turn your travel photos into an A5 hardcover photo book with an illustrated cover inspired by a country or city.',
+      },
+      links: [{ kind: 'site', url: 'https://travorabooks.com' }],
+    },
     voxylio: {
       name: 'Voxylio',
       icon: 'assets/img/apps/voxylio.svg',
