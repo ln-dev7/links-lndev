@@ -31,25 +31,6 @@ window.LN = {
   // dans le dossier ; sa fiche reste une fiche de collab (« Collaboration commerciale »).
   collabs: [
     {
-      id: 'lysties',
-      name: 'Lysties',
-      icon: 'assets/img/apps/lysties.svg',
-      home: true,
-      subtitle: { fr: 'Collaboration commerciale', en: 'Paid partnership' },
-      description: {
-        fr: 'L’appli pour savoir où sortir au Cameroun : restos, cafés, lounges et balades à Douala et Yaoundé, avec les photos et les avis des gens qui y sont allés.',
-        en: 'The app to find where to go out in Cameroon: restaurants, cafés, lounges and outings in Douala and Yaoundé, with photos and reviews from people who have been there.',
-      },
-      // Liens marqués « lndev » pour que Lysties voie les visiteurs venus de mes comptes : paramètres UTM sur le site,
-      // « referrer » sur Google Play (remonte dans la Play Console). L'App Store ne garde une source qu'avec le jeton
-      // fournisseur (pt) de Lysties : on ne l'a pas, d'où le « ct » seul (sans effet tant que pt manque).
-      links: [
-        { kind: 'site', url: 'https://lysties.com/?utm_source=lndev&utm_medium=link_in_bio&utm_campaign=lndev_collab&ref=lndev', label: { fr: 'Découvrir Lysties', en: 'Discover Lysties' } },
-        { kind: 'appStore', url: 'https://apps.apple.com/app/lysties/id6824955261?ct=lndev' },
-        { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lysties.mobile&referrer=utm_source%3Dlndev%26utm_medium%3Dlink_in_bio%26utm_campaign%3Dlndev_collab' },
-      ],
-    },
-    {
       id: 'saily',
       name: 'Saily',
       icon: 'assets/img/apps/saily.svg',
@@ -116,6 +97,19 @@ window.LN = {
         { kind: 'appStore', url: 'https://apps.apple.com/app/tchope/id6791111069' },
         { kind: 'googlePlay', url: 'https://play.google.com/store/apps/details?id=com.lndev.tchope' },
         { kind: 'github', url: 'https://github.com/ln-dev7/tchope' },
+      ],
+    },
+    'petit-goal': {
+      name: 'Petit Goal',
+      icon: 'assets/img/apps/petit-goal.png',
+      platforms: { fr: 'Web et iOS', en: 'Web and iOS' },
+      description: {
+        fr: 'Le football de quartier inspiré du Cameroun : des matchs rapides, des équipes, des terrains et des compétitions à découvrir en solo ou entre amis.',
+        en: 'Cameroon-inspired street football: quick matches, teams, pitches and competitions to discover solo or with friends.',
+      },
+      links: [
+        { kind: 'site', url: 'https://petitgoal.com/' },
+        { kind: 'appStore', url: 'https://apps.apple.com/app/id6851265950' },
       ],
     },
     oddwink: {
