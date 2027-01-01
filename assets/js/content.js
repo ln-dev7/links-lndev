@@ -78,7 +78,7 @@ window.LN = {
         en: 'A browser extension that dubs any subtitled video into your language, live, while you watch. On-device translation, a synthetic voice in sync with playback.',
       },
       links: [
-        { kind: 'site', url: 'https://voxylio.lndev.me' },
+        { kind: 'site', url: 'https://voxylio.com' },
         { kind: 'chrome', url: 'https://chromewebstore.google.com/detail/hahcpbcjfdanjncobfcdeidodfggggkp' },
         { kind: 'edge', url: 'https://microsoftedge.microsoft.com/addons/detail/voxylio-%E2%80%94-doublage-multil/nonohjcbhelhdjgejbadibgkjjfbkepj' },
         { kind: 'firefox', url: 'https://addons.mozilla.org/firefox/addon/voxylio-multilingual-dubbing/' },
